@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="KARMA 2.7 — your modular AI workspace">
+  <title>KARMA 2.7 — AI Workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">K</div><div><b>KARMA</b><small>VERSION 2.7</small></div></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="nav-label">WORKSPACE</div>
+      <button class="nav-item active" data-mode="chat">◉ <span>AI Chat</span></button>
+      <button class="nav-item" data-mode="coding">⌘ <span>Coding</span><em>Core</em></button>
+      <button class="nav-item locked" data-mode="image">▧ <span>Image Studio</span><em>Later</em></button>
+      <button class="nav-item locked" data-mode="video">▷ <span>Video Studio</span><em>Later</em></button>
+      <button class="nav-item locked" data-mode="voice">♫ <span>Voice</span><em>Later</em></button>
+      <button class="nav-item locked" data-mode="research">⌕ <span>Research</span><em>Later</em></button>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="connectionLabel">Checking system…</span><small>Starter build 0.1.0</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><span class="mobile-brand">KARMA 2.7</span><span class="top-context" id="context">AI Workspace / Chat</span></div><div class="online"><i></i> <span id="statusText">Connecting</span></div></header>
+      <section class="content" id="chatView">
+        <div class="hero">
+          <div class="orb"><span>K</span></div>
+          <p class="eyebrow">YOUR MODULAR AI WORKSPACE</p>
+          <h1>What can I help you <span>create?</span></h1>
+          <p class="sub">नमस्ते! मैं KARMA 2.7 हूँ। अपना सवाल लिखें और शुरुआत करें।</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain how to build a modern website step by step.">⌘ <span>Build a website</span></button>
+            <button class="suggestion" data-prompt="Explain this concept in simple Hindi with examples.">✧ <span>Learn something</span></button>
+            <button class="suggestion" data-prompt="Write a Python script to organize files into folders.">⌁ <span>Write code</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" maxlength="12000" placeholder="Message KARMA 2.7…" required></textarea>
+          <div class="composer-foot"><span>AI can make mistakes. Check important information.</span><button id="sendBtn" type="submit" aria-label="Send">↑</button></div>
+        </form>
+        <div class="fineprint">KARMA 2.7 is an experimental modular AI starter. Provider usage limits may apply.</div>
+      </section>
+      <section class="placeholder hidden" id="featureView">
+        <div class="placeholder-icon" id="featureIcon">✧</div>
+        <p class="eyebrow">KARMA MODULE</p><h2 id="featureTitle">Coming soon</h2>
+        <p id="featureDescription">This module will be connected in a later development phase.</p>
+        <button class="back-button" id="backChat">Back to Chat</button>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
