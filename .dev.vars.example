@@ -1,0 +1,5 @@
+# Optional OpenAI-compatible API configuration.
+# Keep secrets on the server. Never put API keys in public/ files.
+AI_BASE_URL=https://YOUR_PROVIDER_HOST/v1
+AI_API_KEY=YOUR_SECRET_KEY
+AI_MODEL=YOUR_CHAT_MODEL
